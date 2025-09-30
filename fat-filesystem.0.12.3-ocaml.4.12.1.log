@@ -1,0 +1,58 @@
+Processing: [default: loading data]
+[fat-filesystem.0.12.3: http]
+[fat-filesystem.0.12.3: extract]
+-> retrieved fat-filesystem.0.12.3  (https://github.com/mirage/ocaml-fat/releases/download/0.12.3/fat-filesystem-0.12.3.tbz)
+[fat-filesystem: jbuilder build]
++ /home/opam/.opam/default/bin/jbuilder "build" "-p" "fat-filesystem" "-j" "767" (CWD=/home/opam/.opam/default/.opam-switch/build/fat-filesystem.0.12.3)
+-       ocamlc src/.fat_filesystem.objs/fat_fs.{cmo,cmt}
+- File "src/fat_fs.ml", line 167, characters 8-17:
+- 167 |         Fmt.kstrf Lwt.fail_with
+-               ^^^^^^^^^
+- Alert deprecated: Fmt.kstrf
+- use Fmt.kstr instead.
+- File "src/fat_fs.ml", line 172, characters 10-19:
+- 172 |           Fmt.kstrf Lwt.fail_with
+-                 ^^^^^^^^^
+- Alert deprecated: Fmt.kstrf
+- use Fmt.kstr instead.
+- File "src/fat_fs.ml", line 192, characters 6-15:
+- 192 |       Fmt.kstrf Lwt.fail_with "error reading essential sectors: %a" pp_error e
+[ERROR] The compilation of fat-filesystem.0.12.3 failed at "jbuilder build -p fat-filesystem -j 767".
+-             ^^^^^^^^^
+- Alert deprecated: Fmt.kstrf
+- use Fmt.kstr instead.
+-       ocamlc bin/.main.eobjs/impl.{cmi,cmo,cmt}
+- File "bin/impl.ml", line 27, characters 15-24:
+- 27 | let fail fmt = Fmt.kstrf Lwt.fail_with fmt
+-                     ^^^^^^^^^
+- Alert deprecated: Fmt.kstrf
+- use Fmt.kstr instead.
+-       ocamlc bin/.main.eobjs/main.{cmi,cmo,cmt} (exit 2)
+- (cd _build/default && /home/opam/.opam/default/bin/ocamlc.opt -w -40 -g -bin-annot -I bin/.main.eobjs -I /home/opam/.opam/default/lib/angstrom -I /home/opam/.opam/default/lib/astring -I /home/opam/.opam/default/lib/bigarray-compat -I /home/opam/.opam/default/lib/bigstringaf -I /home/opam/.opam/default/lib/bytes -I /home/opam/.opam/default/lib/cmdliner -I /home/opam/.opam/default/lib/cstruct -I /home/opam/.opam/default/lib/cstruct-lwt -I /home/opam/.opam/default/lib/fmt -I /home/opam/.opam/default/lib/io-page -I /home/opam/.opam/default/lib/io-page-unix -I /home/opam/.opam/default/lib/logs -I /home/opam/.opam/default/lib/lwt -I /home/opam/.opam/default/lib/lwt/unix -I /home/opam/.opam/default/lib/mirage-block -I /home/opam/.opam/default/lib/mirage-block-lwt -I /home/opam/.opam/default/lib/mirage-block-unix -I /home/opam/.opam/default/lib/mirage-device -I /home/opam/.opam/default/lib/mirage-fs -I /home/opam/.opam/default/lib/mirage-fs-lwt -I /home/opam/.opam/default/lib/mirage-kv -I /home/opam/.opam/default/lib/mirage-kv-lwt -I /home/opam/.opam/default/lib/ocaml/threads -I /home/opam/.opam/default/lib/ocplib-endian -I /home/opam/.opam/default/lib/ocplib-endian/bigstring -I /home/opam/.opam/default/lib/parsexp -I /home/opam/.opam/default/lib/re -I /home/opam/.opam/default/lib/re/str -I /home/opam/.opam/default/lib/result -I /home/opam/.opam/default/lib/rresult -I /home/opam/.opam/default/lib/seq -I /home/opam/.opam/default/lib/sexplib -I /home/opam/.opam/default/lib/sexplib0 -I /home/opam/.opam/default/lib/stringext -I /home/opam/.opam/default/lib/uri -I src/.fat_filesystem.objs -no-alias-deps -o bin/.main.eobjs/main.cmo -c -impl bin/main.ml)
+- File "bin/main.ml", line 45, characters 8-12:
+- 45 |   Term.(pure Common.make $ debug $ verb $ unbuffered)
+-              ^^^^
+- Error: Unbound value pure
+-     ocamlopt src/.fat_filesystem.objs/fat_fs.{cmx,o}
+- File "src/fat_fs.ml", line 167, characters 8-17:
+- 167 |         Fmt.kstrf Lwt.fail_with
+-               ^^^^^^^^^
+- Alert deprecated: Fmt.kstrf
+- use Fmt.kstr instead.
+- File "src/fat_fs.ml", line 172, characters 10-19:
+- 172 |           Fmt.kstrf Lwt.fail_with
+-                 ^^^^^^^^^
+- Alert deprecated: Fmt.kstrf
+- use Fmt.kstr instead.
+- File "src/fat_fs.ml", line 192, characters 6-15:
+- 192 |       Fmt.kstrf Lwt.fail_with "error reading essential sectors: %a" pp_error e
+-             ^^^^^^^^^
+- Alert deprecated: Fmt.kstrf
+- use Fmt.kstr instead.
+-     ocamlopt bin/.main.eobjs/impl.{cmx,o}
+- File "bin/impl.ml", line 27, characters 15-24:
+- 27 | let fail fmt = Fmt.kstrf Lwt.fail_with fmt
+-                     ^^^^^^^^^
+- Alert deprecated: Fmt.kstrf
+- use Fmt.kstr instead.
+build failed... 

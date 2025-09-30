@@ -1,0 +1,93 @@
+Processing: [default: loading data]
+[mastodon-archive-viewer.0.2: http]
+[mastodon-archive-viewer.0.2: extract]
+-> retrieved mastodon-archive-viewer.0.2  (https://github.com/kit-ty-kate/mastodon-archive-viewer/archive/0.2.tar.gz)
+[mastodon-archive-viewer: dune build]
++ /home/opam/.opam/default/bin/dune "build" "-p" "mastodon-archive-viewer" "-j" "767" (CWD=/home/opam/.opam/default/.opam-switch/build/mastodon-archive-viewer.0.2)
+- (cd _build/default && /home/opam/.opam/default/bin/ocamlc.opt -w -40 -safe-string -w A-44-33-4 -open Containers -g -bin-annot -I src/.main.eobjs/byte -I /home/opam/.opam/default/lib/cmdliner -I /home/opam/.opam/default/lib/containers -I /home/opam/.opam/default/lib/containers/monomorphic -I /home/opam/.opam/default/lib/cstruct -I /home/opam/.opam/default/lib/either -I /home/opam/.opam/default/lib/ezjsonm -I /home/opam/.opam/default/lib/ffmpeg -I /home/opam/.opam/default/lib/hex -I /home/opam/.opam/default/lib/jsonm -I /home/opam/.opam/default/lib/ocaml/threads -I /home/opam/.opam/default/lib/ptime -I /home/opam/.opam/default/lib/re -I /home/opam/.opam/default/lib/seq -I /home/opam/.opam/default/lib/sexplib0 -I /home/opam/.opam/default/lib/tyxml -I /home/opam/.opam/default/lib/tyxml/functor -I /home/opam/.opam/default/lib/uutf -no-alias-deps -o src/.main.eobjs/byte/main.cmo -c -impl src/main.ml)
+- File "src/main.ml", line 272, characters 34-40:
+- 272 |     | Some summary -> [tr [td [b [pcdata "CW: "]; pcdata summary]]]
+-                                         ^^^^^^
+- Alert deprecated: Tyxml.Html.pcdata
+- Use txt instead
+- File "src/main.ml", line 272, characters 50-56:
+- 272 |     | Some summary -> [tr [td [b [pcdata "CW: "]; pcdata summary]]]
+-                                                         ^^^^^^
+- Alert deprecated: Tyxml.Html.pcdata
+- Use txt instead
+- File "src/main.ml", line 273, characters 41-47:
+- 273 |     | None when sensitive -> [tr [td [b [pcdata "Sensitive media"]]]]
+-                                                ^^^^^^
+- Alert deprecated: Tyxml.Html.pcdata
+- Use txt instead
+- File "src/main.ml", line 277, characters 30-36:
+- 277 |     | Some url -> [tr [td [b [pcdata "In reply to "]; a ~a:[a_href url] [pcdata url]]]]
+-                                     ^^^^^^
+- Alert deprecated: Tyxml.Html.pcdata
+- Use txt instead
+- File "src/main.ml", line 277, characters 73-79:
+- 277 |     | Some url -> [tr [td [b [pcdata "In reply to "]; a ~a:[a_href url] [pcdata url]]]]
+-                                                                                ^^^^^^
+- Alert deprecated: Tyxml.Html.pcdata
+- Use txt instead
+- File "src/main.ml", line 281, characters 16-22:
+- 281 |     | Public -> pcdata "Public"
+-                       ^^^^^^
+- Alert deprecated: Tyxml.Html.pcdata
+- Use txt instead
+- File "src/main.ml", line 282, characters 18-24:
+- 282 |     | Unlisted -> pcdata "Unlisted"
+-                         ^^^^^^
+- Alert deprecated: Tyxml.Html.pcdata
+- Use txt instead
+- File "src/main.ml", line 283, characters 24-30:
+- 283 |     | Followers_only -> pcdata "Followers only"
+-                               ^^^^^^
+- Alert deprecated: Tyxml.Html.pcdata
+- Use txt instead
+- File "src/main.ml", line 284, characters 12-18:
+- 284 |     | DM -> pcdata "Direct Message"
+-                   ^^^^^^
+- Alert deprecated: Tyxml.Html.pcdata
+- Use txt instead
+- File "src/main.ml", line 288, characters 17-23:
+- 288 |       tr [td [b [pcdata "Tooted at "]; a ~a:[a_href original_url] [pcdata (Format.sprintf "%a" print_time t)]]] ::
+-                        ^^^^^^
+- Alert deprecated: Tyxml.Html.pcdata
+- Use txt instead
+- File "src/main.ml", line 288, characters 67-73:
+- 288 |       tr [td [b [pcdata "Tooted at "]; a ~a:[a_href original_url] [pcdata (Format.sprintf "%a" print_time t)]]] ::
+-                                                                          ^^^^^^
+- Alert deprecated: Tyxml.Html.pcdata
+- Use txt instead
+- File "src/main.ml", line 289, characters 17-23:
+- 289 |       tr [td [b [pcdata "Privacy: "]; print_privacy privacy]] ::
+-                        ^^^^^^
+- Alert deprecated: Tyxml.Html.pcdata
+- Use txt instead
+- File "src/main.ml", line 313, characters 11-17:
+- 313 |         b [pcdata "Boosted at "];
+-                  ^^^^^^
+- Alert deprecated: Tyxml.Html.pcdata
+- Use txt instead
+- File "src/main.ml", line 314, characters 8-14:
+- 314 |         pcdata (Format.sprintf "%a: " print_time t);
+-               ^^^^^^
+- Alert deprecated: Tyxml.Html.pcdata
+- Use txt instead
+- File "src/main.ml", line 315, characters 27-33:
+- 315 |         a ~a:[a_href url] [pcdata url]
+-                                  ^^^^^^
+- Alert deprecated: Tyxml.Html.pcdata
+- Use txt instead
+- File "src/main.ml", line 325, characters 26-32:
+- 325 |   let head = head (title (pcdata "mastodon-archive-viewer")) [charset] in
+-                                 ^^^^^^
+- Alert deprecated: Tyxml.Html.pcdata
+- Use txt instead
+- File "src/main.ml", line 341, characters 2-20:
+- 341 |   Cmdliner.Term.pure main $
+-         ^^^^^^^^^^^^^^^^^^
+- Error: Unbound value Cmdliner.Term.pure
+[ERROR] The compilation of mastodon-archive-viewer.0.2 failed at "dune build -p mastodon-archive-viewer -j 767".
+build failed... 

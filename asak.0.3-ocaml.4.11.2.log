@@ -1,0 +1,11 @@
+Processing: [default: loading data]
+[asak.0.3: http]
+[asak.0.3: extract]
+-> retrieved asak.0.3  (https://github.com/nobrakal/asak/archive/0.3.tar.gz)
+[asak: dune build]
++ /home/opam/.opam/default/bin/dune "build" "-p" "asak" "-j" "767" (CWD=/home/opam/.opam/default/.opam-switch/build/asak.0.3)
+- (cd _build/default && /home/opam/.opam/default/bin/ocamlc.opt -w -40 -g -bin-annot -I bin/.anzad.eobjs/byte -I /home/opam/.opam/default/lib/cmdliner -I /home/opam/.opam/default/lib/ocaml/compiler-libs -I src/.asak.objs/byte -no-alias-deps -o bin/.anzad.eobjs/byte/anzad.cmo -c -impl bin/anzad.pp.ml)
+- File "bin/anzad.ml", line 199, characters 2-11:
+- Error: Unbound value Term.info
+[ERROR] The compilation of asak.0.3 failed at "dune build -p asak -j 767".
+build failed... 

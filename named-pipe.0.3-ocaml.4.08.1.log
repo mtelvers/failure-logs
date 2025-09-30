@@ -1,0 +1,147 @@
+Processing: [default: loading data]
+[named-pipe.0.3: http]
+[named-pipe.0.3: extract]
+-> retrieved named-pipe.0.3  (https://github.com/djs55/ocaml-named-pipe/archive/v0.3.tar.gz)
+[named-pipe: ocaml setup.ml]
++ /home/opam/.opam/default/bin/ocaml "setup.ml" "-configure" "--disable-tests" (CWD=/home/opam/.opam/default/.opam-switch/build/named-pipe.0.3)
+- File "./setup.ml", line 1404, characters 23-41:
+- 1404 |          let compare = Pervasives.compare
+-                               ^^^^^^^^^^^^^^^^^^
+- Alert deprecated: module Stdlib.Pervasives
+- Use Stdlib instead.
+- 
+- If you need to stay compatible with OCaml < 4.07, you can use the 
+- stdlib-shims library: https://github.com/ocaml/stdlib-shims
+- File "setup.ml", line 3252, characters 16-34:
+- Alert deprecated: module Stdlib.Pervasives
+- Use Stdlib instead.
+- 
+- If you need to stay compatible with OCaml < 4.07, you can use the 
+- stdlib-shims library: https://github.com/ocaml/stdlib-shims
+- 
+- Configuration: 
+- ocamlfind: ........................................... /home/opam/.opam/default/bin/ocamlfind
+- ocamlc: .............................................. /home/opam/.opam/default/bin/ocamlc.opt
+- ocamlopt: ............................................ /home/opam/.opam/default/bin/ocamlopt.opt
+- ocamlbuild: .......................................... /home/opam/.opam/default/bin/ocamlbuild
+- Package name: ........................................ named-pipe
+- Package version: ..................................... 0.2
+- os_type: ............................................. Unix
+- system: .............................................. linux
+- architecture: ........................................ amd64
+- ccomp_type: .......................................... cc
+- ocaml_version: ....................................... 4.08.1
+- standard_library_default: ............................ /home/opam/.opam/default/lib/ocaml
+- standard_library: .................................... /home/opam/.opam/default/lib/ocaml
+- bytecomp_c_compiler: ................................. gcc -O2 -fno-strict-aliasing -fwrapv -fcommon -fPIC -D_FILE_OFFSET_BITS=64 -D_REENTRANT
+- native_c_compiler: ................................... gcc -O2 -fno-strict-aliasing -fwrapv -fcommon -D_FILE_OFFSET_BITS=64 -D_REENTRANT
+- model: ............................................... default
+- ext_obj: ............................................. .o
+- ext_asm: ............................................. .s
+- ext_lib: ............................................. .a
+- ext_dll: ............................................. .so
+- default_executable_name: ............................. a.out
+- systhread_supported: ................................. true
+- Install architecture-independent files dir: .......... /usr/local
+- Install architecture-dependent files in dir: ......... $prefix
+- User executables: .................................... $exec_prefix/bin
+- System admin executables: ............................ $exec_prefix/sbin
+- Program executables: ................................. $exec_prefix/libexec
+- Read-only single-machine data: ....................... $prefix/etc
+- Modifiable architecture-independent data: ............ $prefix/com
+- Modifiable single-machine data: ...................... $prefix/var
+- Object code libraries: ............................... $exec_prefix/lib
+- Read-only arch-independent data root: ................ $prefix/share
+- Read-only architecture-independent data: ............. $datarootdir
+- Info documentation: .................................. $datarootdir/info
+- Locale-dependent data: ............................... $datarootdir/locale
+- Man documentation: ................................... $datarootdir/man
+- Documentation root: .................................. $datarootdir/doc/$pkg_name
+- HTML documentation: .................................. $docdir
+- DVI documentation: ................................... $docdir
+- PDF documentation: ................................... $docdir
+- PS documentation: .................................... $docdir
+- findlib_version: ..................................... 1.9.8
+- is_native: ........................................... true
+- suffix_program: ...................................... 
+- Remove a file.: ...................................... rm -f
+- Remove a directory.: ................................. rm -rf
+- Turn ocaml debug flag on: ............................ true
+- Turn ocaml profile flag on: .......................... false
+- Compiler support generation of .cmxs.: ............... true
+- OCamlbuild additional flags: ......................... 
+- Create documentations: ............................... true
+- Compile tests executable and library and run them: ... false
+- pkg_unix: ............................................ /home/opam/.opam/default/lib/ocaml
+- pkg_lwt_unix: ........................................ /home/opam/.opam/default/lib/lwt/unix
+- ocamldoc: ............................................ /home/opam/.opam/default/bin/ocamldoc
+- pkg_cmdliner: ........................................ /home/opam/.opam/default/lib/cmdliner
+- pkg_lwt: ............................................. /home/opam/.opam/default/lib/lwt
+- pkg_bytes: ........................................... /home/opam/.opam/default/lib/bytes
+- 
+[named-pipe: make]
++ /usr/bin/make  (CWD=/home/opam/.opam/default/.opam-switch/build/named-pipe.0.3)
+- ocaml setup.ml -build 
+- File "./setup.ml", line 1404, characters 23-41:
+- 1404 |          let compare = Pervasives.compare
+-                               ^^^^^^^^^^^^^^^^^^
+- Alert deprecated: module Stdlib.Pervasives
+- Use Stdlib instead.
+- 
+- If you need to stay compatible with OCaml < 4.07, you can use the 
+- stdlib-shims library: https://github.com/ocaml/stdlib-shims
+- File "setup.ml", line 3252, characters 16-34:
+- Alert deprecated: module Stdlib.Pervasives
+- Use Stdlib instead.
+- 
+- If you need to stay compatible with OCaml < 4.07, you can use the 
+- stdlib-shims library: https://github.com/ocaml/stdlib-shims
+- W: Cannot find source file matching module 'named-pipe' in library named-pipe
+- + ocamlfind ocamlc -config
+- + ocamlfind ocamlopt unix.cmxa -I /home/opam/.opam/default/lib/ocamlbuild /home/opam/.opam/default/lib/ocamlbuild/ocamlbuildlib.cmxa -linkpkg myocamlbuild.ml /home/opam/.opam/default/lib/ocamlbuild/ocamlbuild.cmx -o myocamlbuild
+- + ocamlfind ocamlc -config
+- + /home/opam/.opam/default/bin/ocamlfind ocamlc -g -package unix -c lib/named_pipe_stubs.c
+- + mv named_pipe_stubs.o lib/named_pipe_stubs.o
+- + /home/opam/.opam/default/bin/ocamlfind ocamlmklib -o lib/named-pipe_stubs -g lib/named_pipe_stubs.o
+- + /home/opam/.opam/default/bin/ocamlfind ocamldep -package unix -modules lib/named_pipe.mli > lib/named_pipe.mli.depends
+- + /home/opam/.opam/default/bin/ocamlfind ocamlc -c -g -annot -bin-annot -package unix -I lib -o lib/named_pipe.cmi lib/named_pipe.mli
+- + /home/opam/.opam/default/bin/ocamlfind ocamldep -package unix -modules lib/named_pipe.ml > lib/named_pipe.ml.depends
+- + /home/opam/.opam/default/bin/ocamlfind ocamlc -c -g -annot -bin-annot -package unix -I lib -o lib/named_pipe.cmo lib/named_pipe.ml
+- + /home/opam/.opam/default/bin/ocamlfind ocamlc -pack -g -annot -bin-annot lib/named_pipe.cmo -o lib/named-pipe.cmo
+- + /home/opam/.opam/default/bin/ocamlfind ocamlc -a -dllib -lnamed-pipe_stubs -cclib -lnamed-pipe_stubs -I lib lib/named-pipe.cmo -o lib/named-pipe.cma
+- + /home/opam/.opam/default/bin/ocamlfind ocamlopt -c -g -annot -bin-annot -package unix -for-pack Named-pipe -I lib -o lib/named_pipe.cmx lib/named_pipe.ml
+- + touch lib/named-pipe.mli  ; if  /home/opam/.opam/default/bin/ocamlfind ocamlopt -pack -g -annot -bin-annot -I lib lib/named_pipe.cmx -o lib/named-pipe.cmx  ; then  rm -f lib/named-pipe.mli  ; else  rm -f lib/named-pipe.mli  ; exit 1; fi
+- + /home/opam/.opam/default/bin/ocamlfind ocamlopt -a -cclib -lnamed-pipe_stubs -I lib lib/named-pipe.cmx -o lib/named-pipe.cmxa
+- + /home/opam/.opam/default/bin/ocamlfind ocamlopt -shared -I lib -I lib lib/named-pipe.cmxa lib/named-pipe.cmx -o lib/named-pipe.cmxs
+- + /home/opam/.opam/default/bin/ocamlfind ocamlc -g -ccopt -I -ccopt /home/opam/.opam/default/lib/lwt -package unix -package lwt.unix -c lwt/named_pipe_lwt_stubs.c
+- + /home/opam/.opam/default/bin/ocamlfind ocamlc -g -ccopt -I -ccopt /home/opam/.opam/default/lib/lwt -package unix -package lwt.unix -c lwt/named_pipe_lwt_stubs.c
+- ocamlfind: [WARNING] Package `threads': Linking problems may arise because of the missing -thread or -vmthread switch
+- + mv named_pipe_lwt_stubs.o lwt/named_pipe_lwt_stubs.o
+- + /home/opam/.opam/default/bin/ocamlfind ocamlmklib -o lwt/named-pipe_lwt_stubs -g lwt/named_pipe_lwt_stubs.o
+- + /home/opam/.opam/default/bin/ocamlfind ocamldep -package unix -package lwt.unix -modules lwt/named_pipe_lwt.mli > lwt/named_pipe_lwt.mli.depends
+- + /home/opam/.opam/default/bin/ocamlfind ocamlc -c -g -annot -bin-annot -I lib -ccopt -I -ccopt /home/opam/.opam/default/lib/lwt -package unix -package lwt.unix -I lwt -I lib -o lwt/named_pipe_lwt.cmi lwt/named_pipe_lwt.mli
+- + /home/opam/.opam/default/bin/ocamlfind ocamlc -c -g -annot -bin-annot -I lib -ccopt -I -ccopt /home/opam/.opam/default/lib/lwt -package unix -package lwt.unix -I lwt -I lib -o lwt/named_pipe_lwt.cmi lwt/named_pipe_lwt.mli
+- ocamlfind: [WARNING] Package `threads': Linking problems may arise because of the missing -thread or -vmthread switch
+- + /home/opam/.opam/default/bin/ocamlfind ocamldep -package unix -package lwt.unix -modules lwt/named_pipe_lwt.ml > lwt/named_pipe_lwt.ml.depends
+- + /home/opam/.opam/default/bin/ocamlfind ocamlc -c -g -annot -bin-annot -I lib -ccopt -I -ccopt /home/opam/.opam/default/lib/lwt -package unix -package lwt.unix -I lwt -I lib -o lwt/named_pipe_lwt.cmo lwt/named_pipe_lwt.ml
+- + /home/opam/.opam/default/bin/ocamlfind ocamlc -c -g -annot -bin-annot -I lib -ccopt -I -ccopt /home/opam/.opam/default/lib/lwt -package unix -package lwt.unix -I lwt -I lib -o lwt/named_pipe_lwt.cmo lwt/named_pipe_lwt.ml
+- ocamlfind: [WARNING] Package `threads': Linking problems may arise because of the missing -thread or -vmthread switch
+- + /home/opam/.opam/default/bin/ocamlfind ocamlc -a -dllib -lnamed-pipe_lwt_stubs -cclib -lnamed-pipe_lwt_stubs -I lwt lwt/named_pipe_lwt.cmo -o lwt/named-pipe_lwt.cma
+- + /home/opam/.opam/default/bin/ocamlfind ocamlopt -c -g -annot -bin-annot -I lib -ccopt -I -ccopt /home/opam/.opam/default/lib/lwt -package unix -package lwt.unix -I lwt -I lib -o lwt/named_pipe_lwt.cmx lwt/named_pipe_lwt.ml
+- + /home/opam/.opam/default/bin/ocamlfind ocamlopt -c -g -annot -bin-annot -I lib -ccopt -I -ccopt /home/opam/.opam/default/lib/lwt -package unix -package lwt.unix -I lwt -I lib -o lwt/named_pipe_lwt.cmx lwt/named_pipe_lwt.ml
+- ocamlfind: [WARNING] Package `threads': Linking problems may arise because of the missing -thread or -vmthread switch
+- + /home/opam/.opam/default/bin/ocamlfind ocamlopt -a -cclib -lnamed-pipe_lwt_stubs -I lwt lwt/named_pipe_lwt.cmx -o lwt/named-pipe_lwt.cmxa
+- + /home/opam/.opam/default/bin/ocamlfind ocamlopt -shared -I lwt -I lwt lwt/named-pipe_lwt.cmxa lwt/named_pipe_lwt.cmx -o lwt/named-pipe_lwt.cmxs
+- + /home/opam/.opam/default/bin/ocamlfind ocamldep -package unix -package lwt.unix -package lwt -package cmdliner -package bytes -modules src/pipecat.ml > src/pipecat.ml.depends
+- + /home/opam/.opam/default/bin/ocamlfind ocamlc -c -g -annot -bin-annot -I lib -I lwt -package unix -package lwt.unix -package lwt -package cmdliner -package bytes -I src -I lib -I lwt -o src/pipecat.cmo src/pipecat.ml
+- + /home/opam/.opam/default/bin/ocamlfind ocamlc -c -g -annot -bin-annot -I lib -I lwt -package unix -package lwt.unix -package lwt -package cmdliner -package bytes -I src -I lib -I lwt -o src/pipecat.cmo src/pipecat.ml
+- ocamlfind: [WARNING] Package `threads': Linking problems may arise because of the missing -thread or -vmthread switch
+- File "src/pipecat.ml", line 115, characters 8-12:
+- 115 |   Term.(pure main $ listen $ echo $ path),
+-               ^^^^
+- Error: Unbound value pure
+- Command exited with code 2.
+- E: Failure("Command ''/home/opam/.opam/default/bin/ocamlbuild' lib/libnamed-pipe_stubs.a lib/dllnamed-pipe_stubs.so lib/named-pipe.cma lib/named-pipe.cmxa lib/named-pipe.a lib/named-pipe.cmxs lwt/libnamed-pipe_lwt_stubs.a lwt/dllnamed-pipe_lwt_stubs.so lwt/named-pipe_lwt.cma lwt/named-pipe_lwt.cmxa lwt/named-pipe_lwt.a lwt/named-pipe_lwt.cmxs src/pipecat.native -use-ocamlfind -tag debug' terminated with error code 10")
+- make: *** [Makefile:7: build] Error 1
+[ERROR] The compilation of named-pipe.0.3 failed at "make".
+build failed... 

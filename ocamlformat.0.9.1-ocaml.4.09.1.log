@@ -1,0 +1,19 @@
+Processing: [default: loading data]
+[ocamlformat.0.9.1: http]
+[ocamlformat.0.9.1: extract]
+-> retrieved ocamlformat.0.9.1  (https://github.com/ocaml-ppx/ocamlformat/archive/0.9.1.tar.gz)
+[ocamlformat: dune build]
++ /home/opam/.opam/default/bin/dune "build" "-p" "ocamlformat" "-j" "767" (CWD=/home/opam/.opam/default/.opam-switch/build/ocamlformat.0.9.1)
+- (cd _build/default && /home/opam/.opam/default/bin/ocamlopt.opt -w -40 -open Import -g -I src/.ocamlformat.eobjs/byte -I src/.ocamlformat.eobjs/native -I /home/opam/.opam/default/lib/astring -I /home/opam/.opam/default/lib/base -I /home/opam/.opam/default/lib/base/base_internalhash_types -I /home/opam/.opam/default/lib/base/caml -I /home/opam/.opam/default/lib/base/shadow_stdlib -I /home/opam/.opam/default/lib/cmdliner -I /home/opam/.opam/default/lib/fpath -I /home/opam/.opam/default/lib/ocaml-migrate-parsetree -I /home/opam/.opam/default/lib/ocaml/compiler-libs -I /home/opam/.opam/default/lib/octavius -I /home/opam/.opam/default/lib/ppx_derivers -I /home/opam/.opam/default/lib/result -I /home/opam/.opam/default/lib/sexplib0 -I /home/opam/.opam/default/lib/stdio -I /home/opam/.opam/default/lib/uutf -I src/import/.import.objs/byte -I src/import/.import.objs/native -I vendor/ocamlformat_support/.format_.objs/byte -I vendor/ocamlformat_support/.format_.objs/native -intf-suffix .ml -no-alias-deps -o src/.ocamlformat.eobjs/native/conf.cmx -c -impl src/Conf.ml)
+- File "src/Conf.ml", line 119, characters 10-19:
+- 119 |     match Term.eval (Term.(ret (const validate $ tuple !args)), info) with
+-                 ^^^^^^^^^
+- Error: Unbound value Term.eval
+- (cd _build/default && /home/opam/.opam/default/bin/ocamlc.opt -w -40 -open Import -g -bin-annot -I src/.ocamlformat.eobjs/byte -I /home/opam/.opam/default/lib/astring -I /home/opam/.opam/default/lib/base -I /home/opam/.opam/default/lib/base/base_internalhash_types -I /home/opam/.opam/default/lib/base/caml -I /home/opam/.opam/default/lib/base/shadow_stdlib -I /home/opam/.opam/default/lib/cmdliner -I /home/opam/.opam/default/lib/fpath -I /home/opam/.opam/default/lib/ocaml-migrate-parsetree -I /home/opam/.opam/default/lib/ocaml/compiler-libs -I /home/opam/.opam/default/lib/octavius -I /home/opam/.opam/default/lib/ppx_derivers -I /home/opam/.opam/default/lib/result -I /home/opam/.opam/default/lib/sexplib0 -I /home/opam/.opam/default/lib/stdio -I /home/opam/.opam/default/lib/uutf -I src/import/.import.objs/byte -I vendor/ocamlformat_support/.format_.objs/byte -no-alias-deps -o src/.ocamlformat.eobjs/byte/sugar.cmi -c -intf src/Sugar.mli)
+- File "src/Sugar.mli", line 50, characters 14-23:
+- 50 |   -> arg_kind sexp_list * expression Ast.xt
+-                    ^^^^^^^^^
+- Alert deprecated: Import.sexp_list
+- [since 2019-03] use [@sexp.list] instead
+[ERROR] The compilation of ocamlformat.0.9.1 failed at "dune build -p ocamlformat -j 767".
+build failed... 

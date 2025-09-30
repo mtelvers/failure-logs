@@ -1,0 +1,126 @@
+Processing: [default: loading data]
+[coq-serapi.8.9.0+0.6.0: http]
+[coq-serapi.8.9.0+0.6.0: extract]
+-> retrieved coq-serapi.8.9.0+0.6.0  (https://github.com/ejgallego/coq-serapi/archive/8.9.0+0.6.0.tar.gz)
+[coq-serapi: dune build]
++ /home/opam/.opam/default/bin/dune "build" "-p" "coq-serapi" "-j" "767" (CWD=/home/opam/.opam/default/.opam-switch/build/coq-serapi.8.9.0+0.6.0)
+- (cd _build/default && /home/opam/.opam/default/bin/ocamlc.opt -w -40 -rectypes -g -bin-annot -I serapi/.serapi.objs/byte -I /home/opam/.opam/default/lib/base/caml -I /home/opam/.opam/default/lib/camlp5 -I /home/opam/.opam/default/lib/coq/clib -I /home/opam/.opam/default/lib/coq/config -I /home/opam/.opam/default/lib/coq/engine -I /home/opam/.opam/default/lib/coq/interp -I /home/opam/.opam/default/lib/coq/kernel -I /home/opam/.opam/default/lib/coq/kernel/byterun -I /home/opam/.opam/default/lib/coq/lib -I /home/opam/.opam/default/lib/coq/library -I /home/opam/.opam/default/lib/coq/parsing -I /home/opam/.opam/default/lib/coq/plugins/ltac -I /home/opam/.opam/default/lib/coq/pretyping -I /home/opam/.opam/default/lib/coq/printing -I /home/opam/.opam/default/lib/coq/proofs -I /home/opam/.opam/default/lib/coq/stm -I /home/opam/.opam/default/lib/coq/tactics -I /home/opam/.opam/default/lib/coq/vernac -I /home/opam/.opam/default/lib/num -I /home/opam/.opam/default/lib/ocaml/threads -I /home/opam/.opam/default/lib/parsexp -I /home/opam/.opam/default/lib/sexplib -I /home/opam/.opam/default/lib/sexplib0 -no-alias-deps -o serapi/.serapi.objs/byte/serapi_protocol.cmi -c -intf serapi/serapi_protocol.mli)
+- File "serapi/serapi_protocol.mli", line 134, characters 23-32:
+- 134 |   { preds : query_pred sexp_list;
+-                              ^^^^^^^^^
+- Alert deprecated: Sexplib.Conv.sexp_list
+- [since 2019-03] use [@sexp.list] instead
+- File "serapi/serapi_protocol.mli", line 135, characters 16-27:
+- 135 |     limit : int sexp_option;
+-                       ^^^^^^^^^^^
+- Alert deprecated: Sexplib.Conv.sexp_option
+- [since 2019-03] use [@sexp.option] instead
+- File "serapi/serapi_protocol.mli", line 177, characters 21-32:
+- 177 |   lim    : int       sexp_option;
+-                            ^^^^^^^^^^^
+- Alert deprecated: Sexplib.Conv.sexp_option
+- [since 2019-03] use [@sexp.option] instead
+- File "serapi/serapi_protocol.mli", line 178, characters 21-32:
+- 178 |   ontop  : Stateid.t sexp_option;
+-                            ^^^^^^^^^^^
+- Alert deprecated: Sexplib.Conv.sexp_option
+- [since 2019-03] use [@sexp.option] instead
+- File "serapi/serapi_protocol.mli", line 179, characters 21-32:
+- 179 |   newtip : Stateid.t sexp_option;
+-                            ^^^^^^^^^^^
+- Alert deprecated: Sexplib.Conv.sexp_option
+- [since 2019-03] use [@sexp.option] instead
+- File "serapi/serapi_protocol.mli", line 193, characters 37-48:
+- 193 |   iload_path   : Mltop.coq_path list sexp_option;
+-                                            ^^^^^^^^^^^
+- Alert deprecated: Sexplib.Conv.sexp_option
+- [since 2019-03] use [@sexp.option] instead
+- File "serapi/serapi_protocol.mli", line 196, characters 61-72:
+- 196 |   require_libs : (string * string option * bool option) list sexp_option;
+-                                                                    ^^^^^^^^^^^
+- Alert deprecated: Sexplib.Conv.sexp_option
+- [since 2019-03] use [@sexp.option] instead
+- (cd _build/default && /home/opam/.opam/default/bin/ocamlopt.opt -w -40 -rectypes -g -I serapi/.serapi.objs/byte -I serapi/.serapi.objs/native -I /home/opam/.opam/default/lib/base/caml -I /home/opam/.opam/default/lib/camlp5 -I /home/opam/.opam/default/lib/coq/clib -I /home/opam/.opam/default/lib/coq/config -I /home/opam/.opam/default/lib/coq/engine -I /home/opam/.opam/default/lib/coq/interp -I /home/opam/.opam/default/lib/coq/kernel -I /home/opam/.opam/default/lib/coq/kernel/byterun -I /home/opam/.opam/default/lib/coq/lib -I /home/opam/.opam/default/lib/coq/library -I /home/opam/.opam/default/lib/coq/parsing -I /home/opam/.opam/default/lib/coq/plugins/ltac -I /home/opam/.opam/default/lib/coq/pretyping -I /home/opam/.opam/default/lib/coq/printing -I /home/opam/.opam/default/lib/coq/proofs -I /home/opam/.opam/default/lib/coq/stm -I /home/opam/.opam/default/lib/coq/tactics -I /home/opam/.opam/default/lib/coq/vernac -I /home/opam/.opam/default/lib/num -I /home/opam/.opam/default/lib/ocaml/threads -I /home/opam/.opam/default/lib/parsexp -I /home/opam/.opam/default/lib/sexplib -I /home/opam/.opam/default/lib/sexplib0 -intf-suffix .ml -no-alias-deps -o serapi/.serapi.objs/native/serapi_protocol.cmx -c -impl serapi/serapi_protocol.ml)
+- File "serapi/serapi_protocol.ml", line 356, characters 23-32:
+- 356 |   { preds : query_pred sexp_list;
+-                              ^^^^^^^^^
+- Alert deprecated: Sexplib.Conv.sexp_list
+- [since 2019-03] use [@sexp.list] instead
+- File "serapi/serapi_protocol.ml", line 357, characters 16-27:
+- 357 |     limit : int sexp_option;
+-                       ^^^^^^^^^^^
+- Alert deprecated: Sexplib.Conv.sexp_option
+- [since 2019-03] use [@sexp.option] instead
+- File "serapi/serapi_protocol.ml", line 622, characters 21-32:
+- 622 |   lim    : int       sexp_option;
+-                            ^^^^^^^^^^^
+- Alert deprecated: Sexplib.Conv.sexp_option
+- [since 2019-03] use [@sexp.option] instead
+- File "serapi/serapi_protocol.ml", line 623, characters 21-32:
+- 623 |   ontop  : Stateid.t sexp_option;
+-                            ^^^^^^^^^^^
+- Alert deprecated: Sexplib.Conv.sexp_option
+- [since 2019-03] use [@sexp.option] instead
+- File "serapi/serapi_protocol.ml", line 624, characters 21-32:
+- 624 |   newtip : Stateid.t sexp_option;
+-                            ^^^^^^^^^^^
+- Alert deprecated: Sexplib.Conv.sexp_option
+- [since 2019-03] use [@sexp.option] instead
+- File "serapi/serapi_protocol.ml", line 725, characters 37-48:
+- 725 |   iload_path   : Mltop.coq_path list sexp_option;
+-                                            ^^^^^^^^^^^
+- Alert deprecated: Sexplib.Conv.sexp_option
+- [since 2019-03] use [@sexp.option] instead
+- File "serapi/serapi_protocol.ml", line 728, characters 61-72:
+- 728 |   require_libs : (string * string option * bool option) list sexp_option;
+-                                                                    ^^^^^^^^^^^
+- Alert deprecated: Sexplib.Conv.sexp_option
+- [since 2019-03] use [@sexp.option] instead
+- (cd _build/default && /home/opam/.opam/default/bin/ocamlc.opt -w -40 -rectypes -g -bin-annot -I sertop/.sertop.eobjs/byte -I /home/opam/.opam/default/lib/base/caml -I /home/opam/.opam/default/lib/camlp5 -I /home/opam/.opam/default/lib/cmdliner -I /home/opam/.opam/default/lib/coq/clib -I /home/opam/.opam/default/lib/coq/config -I /home/opam/.opam/default/lib/coq/engine -I /home/opam/.opam/default/lib/coq/interp -I /home/opam/.opam/default/lib/coq/kernel -I /home/opam/.opam/default/lib/coq/kernel/byterun -I /home/opam/.opam/default/lib/coq/lib -I /home/opam/.opam/default/lib/coq/library -I /home/opam/.opam/default/lib/coq/parsing -I /home/opam/.opam/default/lib/coq/plugins/ltac -I /home/opam/.opam/default/lib/coq/pretyping -I /home/opam/.opam/default/lib/coq/printing -I /home/opam/.opam/default/lib/coq/proofs -I /home/opam/.opam/default/lib/coq/stm -I /home/opam/.opam/default/lib/coq/tactics -I /home/opam/.opam/default/lib/coq/vernac -I /home/opam/.opam/default/lib/findlib -I /home/opam/.opam/default/lib/num -I /home/opam/.opam/default/lib/ocaml/threads -I /home/opam/.opam/default/lib/parsexp -I /home/opam/.opam/default/lib/ppx_sexp_conv/runtime-lib -I /home/opam/.opam/default/lib/sexplib -I /home/opam/.opam/default/lib/sexplib0 -I serapi/.serapi.objs/byte -I serlib/.serlib.objs/byte -I serlib/plugins/ltac/.serlib_ltac.objs/byte -I sertop/.sertoplib.objs/byte -no-alias-deps -o sertop/.sertop.eobjs/byte/sertop.cmo -c -impl sertop/sertop.ml)
+- File "sertop/sertop.ml", line 75, characters 2-11:
+- 75 |   Term.info "sertop" ~version:sertop_version ~doc ~man
+-        ^^^^^^^^^
+- Error: Unbound value Term.info
+- (cd _build/default && /home/opam/.opam/default/bin/ocamlopt.opt -w -40 -rectypes -g -ppx '.ppx/ad716e0ed77d42ee1c0a4becf7f90566/ppx.exe --as-ppx --cookie '\''library-name="sertoplib"'\''' -I sertop/.sertoplib.objs/byte -I sertop/.sertoplib.objs/native -I /home/opam/.opam/default/lib/base/caml -I /home/opam/.opam/default/lib/camlp5 -I /home/opam/.opam/default/lib/cmdliner -I /home/opam/.opam/default/lib/coq/clib -I /home/opam/.opam/default/lib/coq/config -I /home/opam/.opam/default/lib/coq/engine -I /home/opam/.opam/default/lib/coq/interp -I /home/opam/.opam/default/lib/coq/kernel -I /home/opam/.opam/default/lib/coq/kernel/byterun -I /home/opam/.opam/default/lib/coq/lib -I /home/opam/.opam/default/lib/coq/library -I /home/opam/.opam/default/lib/coq/parsing -I /home/opam/.opam/default/lib/coq/plugins/ltac -I /home/opam/.opam/default/lib/coq/pretyping -I /home/opam/.opam/default/lib/coq/printing -I /home/opam/.opam/default/lib/coq/proofs -I /home/opam/.opam/default/lib/coq/stm -I /home/opam/.opam/default/lib/coq/tactics -I /home/opam/.opam/default/lib/coq/vernac -I /home/opam/.opam/default/lib/findlib -I /home/opam/.opam/default/lib/num -I /home/opam/.opam/default/lib/ocaml/threads -I /home/opam/.opam/default/lib/parsexp -I /home/opam/.opam/default/lib/ppx_sexp_conv/runtime-lib -I /home/opam/.opam/default/lib/sexplib -I /home/opam/.opam/default/lib/sexplib0 -I serapi/.serapi.objs/byte -I serapi/.serapi.objs/native -I serlib/.serlib.objs/byte -I serlib/.serlib.objs/native -I serlib/plugins/ltac/.serlib_ltac.objs/byte -I serlib/plugins/ltac/.serlib_ltac.objs/native -intf-suffix .ml -no-alias-deps -o sertop/.sertoplib.objs/native/sertop_ser.cmx -c -impl sertop/sertop_ser.ml)
+- File "sertop/sertop_ser.ml", line 168, characters 33-42:
+- 168 |      Sexplib.Conv.sexp_list   := sexp_list;
+-                                        ^^^^^^^^^
+- Alert deprecated: Sexplib.Conv.sexp_list
+- [since 2019-03] use [@sexp.list] instead
+- File "sertop/sertop_ser.ml", line 169, characters 33-44:
+- 169 |      Sexplib.Conv.sexp_option := sexp_option;
+-                                        ^^^^^^^^^^^
+- Alert deprecated: Sexplib.Conv.sexp_option
+- [since 2019-03] use [@sexp.option] instead
+- File "sertop/sertop_ser.ml", line 225, characters 33-44:
+- 225 |      Sexplib.Conv.sexp_option := sexp_option;
+-                                        ^^^^^^^^^^^
+- Alert deprecated: Sexplib.Conv.sexp_option
+- [since 2019-03] use [@sexp.option] instead
+- File "sertop/sertop_ser.ml", line 225, characters 33-44:
+- 225 |      Sexplib.Conv.sexp_option := sexp_option;
+-                                        ^^^^^^^^^^^
+- Alert deprecated: Sexplib.Conv.sexp_option
+- [since 2019-03] use [@sexp.option] instead
+- File "sertop/sertop_ser.ml", line 225, characters 33-44:
+- 225 |      Sexplib.Conv.sexp_option := sexp_option;
+-                                        ^^^^^^^^^^^
+- Alert deprecated: Sexplib.Conv.sexp_option
+- [since 2019-03] use [@sexp.option] instead
+- File "sertop/sertop_ser.ml", line 237, characters 33-44:
+- 237 |      Sexplib.Conv.sexp_option := sexp_option;
+-                                        ^^^^^^^^^^^
+- Alert deprecated: Sexplib.Conv.sexp_option
+- [since 2019-03] use [@sexp.option] instead
+- File "sertop/sertop_ser.ml", line 237, characters 33-44:
+- 237 |      Sexplib.Conv.sexp_option := sexp_option;
+-                                        ^^^^^^^^^^^
+- Alert deprecated: Sexplib.Conv.sexp_option
+- [since 2019-03] use [@sexp.option] instead
+- (cd _build/default && /home/opam/.opam/default/bin/ocamlopt.opt -w -40 -rectypes -g -ppx '.ppx/ad716e0ed77d42ee1c0a4becf7f90566/ppx.exe --as-ppx --cookie '\''library-name="sertoplib"'\''' -I sertop/.sertoplib.objs/byte -I sertop/.sertoplib.objs/native -I /home/opam/.opam/default/lib/base/caml -I /home/opam/.opam/default/lib/camlp5 -I /home/opam/.opam/default/lib/cmdliner -I /home/opam/.opam/default/lib/coq/clib -I /home/opam/.opam/default/lib/coq/config -I /home/opam/.opam/default/lib/coq/engine -I /home/opam/.opam/default/lib/coq/interp -I /home/opam/.opam/default/lib/coq/kernel -I /home/opam/.opam/default/lib/coq/kernel/byterun -I /home/opam/.opam/default/lib/coq/lib -I /home/opam/.opam/default/lib/coq/library -I /home/opam/.opam/default/lib/coq/parsing -I /home/opam/.opam/default/lib/coq/plugins/ltac -I /home/opam/.opam/default/lib/coq/pretyping -I /home/opam/.opam/default/lib/coq/printing -I /home/opam/.opam/default/lib/coq/proofs -I /home/opam/.opam/default/lib/coq/stm -I /home/opam/.opam/default/lib/coq/tactics -I /home/opam/.opam/default/lib/coq/vernac -I /home/opam/.opam/default/lib/findlib -I /home/opam/.opam/default/lib/num -I /home/opam/.opam/default/lib/ocaml/threads -I /home/opam/.opam/default/lib/parsexp -I /home/opam/.opam/default/lib/ppx_sexp_conv/runtime-lib -I /home/opam/.opam/default/lib/sexplib -I /home/opam/.opam/default/lib/sexplib0 -I serapi/.serapi.objs/byte -I serapi/.serapi.objs/native -I serlib/.serlib.objs/byte -I serlib/.serlib.objs/native -I serlib/plugins/ltac/.serlib_ltac.objs/byte -I serlib/plugins/ltac/.serlib_ltac.objs/native -intf-suffix .ml -no-alias-deps -o sertop/.sertoplib.objs/native/sercomp_lib.cmx -c -impl sertop/sercomp_lib.ml)
+- File "sertop/sercomp_lib.ml", line 168, characters 4-13:
+- 168 |     Term.info name ~version:comp_version ~doc ~man
+-           ^^^^^^^^^
+- Error: Unbound value Term.info
+[ERROR] The compilation of coq-serapi.8.9.0+0.6.0 failed at "dune build -p coq-serapi -j 767".
+build failed... 
