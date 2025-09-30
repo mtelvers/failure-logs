@@ -18,6 +18,7 @@ Processing: [default: loading data]
 - Warning: jbuild files are deprecated, please convert this file to a dune file
 - instead.
 - Note: You can use "dune upgrade" to convert your project to dune.
+[ERROR] The compilation of fat-filesystem.0.12.3 failed at "jbuilder build -p fat-filesystem -j 767".
 -       ocamlc src/.fat_filesystem.objs/byte/fat_fs.{cmo,cmt}
 - File "src/fat_fs.ml", line 167, characters 8-17:
 - 167 |         Fmt.kstrf Lwt.fail_with
@@ -57,7 +58,6 @@ Processing: [default: loading data]
 - Alert deprecated: Fmt.kstrf
 - use Fmt.kstr instead.
 -       ocamlc bin/.main.eobjs/byte/main.{cmi,cmo,cmt} (exit 2)
-[ERROR] The compilation of fat-filesystem.0.12.3 failed at "jbuilder build -p fat-filesystem -j 767".
 - (cd _build/default && /home/opam/.opam/default/bin/ocamlc.opt -w -40 -g -bin-annot -I bin/.main.eobjs/byte -I /home/opam/.opam/default/lib/angstrom -I /home/opam/.opam/default/lib/astring -I /home/opam/.opam/default/lib/bigarray-compat -I /home/opam/.opam/default/lib/bigstringaf -I /home/opam/.opam/default/lib/bytes -I /home/opam/.opam/default/lib/cmdliner -I /home/opam/.opam/default/lib/cstruct -I /home/opam/.opam/default/lib/cstruct-lwt -I /home/opam/.opam/default/lib/fmt -I /home/opam/.opam/default/lib/io-page -I /home/opam/.opam/default/lib/io-page-unix -I /home/opam/.opam/default/lib/logs -I /home/opam/.opam/default/lib/lwt -I /home/opam/.opam/default/lib/lwt/unix -I /home/opam/.opam/default/lib/mirage-block -I /home/opam/.opam/default/lib/mirage-block-lwt -I /home/opam/.opam/default/lib/mirage-block-unix -I /home/opam/.opam/default/lib/mirage-device -I /home/opam/.opam/default/lib/mirage-fs -I /home/opam/.opam/default/lib/mirage-fs-lwt -I /home/opam/.opam/default/lib/mirage-kv -I /home/opam/.opam/default/lib/mirage-kv-lwt -I /home/opam/.opam/default/lib/ocaml/threads -I /home/opam/.opam/default/lib/ocplib-endian -I /home/opam/.opam/default/lib/ocplib-endian/bigstring -I /home/opam/.opam/default/lib/parsexp -I /home/opam/.opam/default/lib/re -I /home/opam/.opam/default/lib/re/str -I /home/opam/.opam/default/lib/result -I /home/opam/.opam/default/lib/rresult -I /home/opam/.opam/default/lib/seq -I /home/opam/.opam/default/lib/sexplib -I /home/opam/.opam/default/lib/sexplib0 -I /home/opam/.opam/default/lib/stringext -I /home/opam/.opam/default/lib/uri -I src/.fat_filesystem.objs/byte -I src/.fat_filesystem.objs/native -no-alias-deps -o bin/.main.eobjs/byte/main.cmo -c -impl bin/main.ml)
 - File "bin/main.ml", line 45, characters 8-12:
 - 45 |   Term.(pure Common.make $ debug $ verb $ unbuffered)

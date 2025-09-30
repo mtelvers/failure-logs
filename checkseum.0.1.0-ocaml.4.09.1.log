@@ -14,10 +14,9 @@ Processing: [default: loading data]
 - There are no supported versions of this extension in version 1.7 of the dune
 - language.
 - 
--       ocamlc bin/.crc32c.eobjs/byte/crc32c.{cmi,cmo,cmt} (exit 2)
-[ERROR] The compilation of checkseum.0.1.0 failed at "dune build -p checkseum -j 767".
-- (cd _build/default && /home/opam/.opam/default/bin/ocamlc.opt -w -40 -g -bin-annot -I bin/.crc32c.eobjs/byte -I /home/opam/.opam/default/lib/cmdliner -I /home/opam/.opam/default/lib/fmt -I /home/opam/.opam/default/lib/optint -I /home/opam/.opam/default/lib/rresult -I bin/.common.objs/byte -I bin/.common.objs/native -I src-c/.checkseum_c.objs/byte -I src-c/.checkseum_c.objs/native -I src-c/native/.laolao.objs/byte -I src-c/native/.laolao.objs/native -no-alias-deps -o bin/.crc32c.eobjs/byte/crc32c.cmo -c -impl bin/crc32c.ml)
-- File "bin/crc32c.ml", line 41, characters 14-32:
+-       ocamlc bin/.crc32.eobjs/byte/crc32.{cmi,cmo,cmt} (exit 2)
+- (cd _build/default && /home/opam/.opam/default/bin/ocamlc.opt -w -40 -g -bin-annot -I bin/.crc32.eobjs/byte -I /home/opam/.opam/default/lib/cmdliner -I /home/opam/.opam/default/lib/fmt -I /home/opam/.opam/default/lib/optint -I /home/opam/.opam/default/lib/rresult -I bin/.common.objs/byte -I bin/.common.objs/native -I src-c/.checkseum_c.objs/byte -I src-c/.checkseum_c.objs/native -I src-c/native/.laolao.objs/byte -I src-c/native/.laolao.objs/native -no-alias-deps -o bin/.crc32.eobjs/byte/crc32.cmo -c -impl bin/crc32.ml)
+- File "bin/crc32.ml", line 41, characters 14-32:
 - 41 |   let exits = Term.default_exits in
 -                    ^^^^^^^^^^^^^^^^^^
 - Error: Unbound value Term.default_exits
@@ -27,10 +26,11 @@ Processing: [default: loading data]
 - 41 |   let exits = Term.default_exits in
 -                    ^^^^^^^^^^^^^^^^^^
 - Error: Unbound value Term.default_exits
--       ocamlc bin/.crc32.eobjs/byte/crc32.{cmi,cmo,cmt} (exit 2)
-- (cd _build/default && /home/opam/.opam/default/bin/ocamlc.opt -w -40 -g -bin-annot -I bin/.crc32.eobjs/byte -I /home/opam/.opam/default/lib/cmdliner -I /home/opam/.opam/default/lib/fmt -I /home/opam/.opam/default/lib/optint -I /home/opam/.opam/default/lib/rresult -I bin/.common.objs/byte -I bin/.common.objs/native -I src-c/.checkseum_c.objs/byte -I src-c/.checkseum_c.objs/native -I src-c/native/.laolao.objs/byte -I src-c/native/.laolao.objs/native -no-alias-deps -o bin/.crc32.eobjs/byte/crc32.cmo -c -impl bin/crc32.ml)
-- File "bin/crc32.ml", line 41, characters 14-32:
+-       ocamlc bin/.crc32c.eobjs/byte/crc32c.{cmi,cmo,cmt} (exit 2)
+- (cd _build/default && /home/opam/.opam/default/bin/ocamlc.opt -w -40 -g -bin-annot -I bin/.crc32c.eobjs/byte -I /home/opam/.opam/default/lib/cmdliner -I /home/opam/.opam/default/lib/fmt -I /home/opam/.opam/default/lib/optint -I /home/opam/.opam/default/lib/rresult -I bin/.common.objs/byte -I bin/.common.objs/native -I src-c/.checkseum_c.objs/byte -I src-c/.checkseum_c.objs/native -I src-c/native/.laolao.objs/byte -I src-c/native/.laolao.objs/native -no-alias-deps -o bin/.crc32c.eobjs/byte/crc32c.cmo -c -impl bin/crc32c.ml)
+- File "bin/crc32c.ml", line 41, characters 14-32:
 - 41 |   let exits = Term.default_exits in
 -                    ^^^^^^^^^^^^^^^^^^
 - Error: Unbound value Term.default_exits
+[ERROR] The compilation of checkseum.0.1.0 failed at "dune build -p checkseum -j 767".
 build failed... 

@@ -4,11 +4,11 @@ Processing: [default: loading data]
 -> retrieved spin.0.6.0  (https://github.com/tmattio/spin/releases/download/0.6.0/spin-0.6.0.tbz)
 [spin: dune build]
 + /home/opam/.opam/default/bin/dune "build" "-p" "spin" "-j" "767" "@install" (CWD=/home/opam/.opam/default/.opam-switch/build/spin.0.6.0)
-- (cd _build/default/template && /home/opam/.opam/default/bin/ocaml-crunch -m plain cli -o cli.ml)
-- Generating cli.ml
-- Skipping generation of .mli
 - (cd _build/default/template && /home/opam/.opam/default/bin/ocaml-crunch -m plain lib -o lib.ml)
 - Generating lib.ml
+- Skipping generation of .mli
+- (cd _build/default/template && /home/opam/.opam/default/bin/ocaml-crunch -m plain cli -o cli.ml)
+- Generating cli.ml
 - Skipping generation of .mli
 - (cd _build/default/template && /home/opam/.opam/default/bin/ocaml-crunch -m plain ppx -o ppx.ml)
 - Generating ppx.ml

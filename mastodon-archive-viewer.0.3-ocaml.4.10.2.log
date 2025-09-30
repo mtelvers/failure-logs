@@ -89,5 +89,5 @@ Processing: [default: loading data]
 - 355 |   Cmdliner.Term.pure main $
 -         ^^^^^^^^^^^^^^^^^^
 - Error: Unbound value Cmdliner.Term.pure
-build failed... 
 [ERROR] The compilation of mastodon-archive-viewer.0.3 failed at "dune build -p mastodon-archive-viewer -j 767".
+build failed... 

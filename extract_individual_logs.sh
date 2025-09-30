@@ -13,13 +13,13 @@ WITH failed_packages AS (
         name,
         compiler,
         log
-    FROM file('dbd126f1b3e13b70b1010ac087a896c6f0d80bc5.parquet')
+    FROM file('e3900700c20765e5965672739ab53079e6706bf3.parquet')
     WHERE status = 'failure'
       AND (name, compiler) IN (
         SELECT
             new_data.name,
             new_data.compiler
-        FROM file('dbd126f1b3e13b70b1010ac087a896c6f0d80bc5.parquet') new_data
+        FROM file('e3900700c20765e5965672739ab53079e6706bf3.parquet') new_data
         INNER JOIN file('9d41c151d08f6a0b20af7d27883e0429039ccd6e.parquet') old_data
             ON new_data.name = old_data.name
             AND new_data.compiler = old_data.compiler

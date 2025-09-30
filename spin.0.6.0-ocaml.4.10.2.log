@@ -7,14 +7,14 @@ Processing: [default: loading data]
 - (cd _build/default/template && /home/opam/.opam/default/bin/ocaml-crunch -m plain lib -o lib.ml)
 - Generating lib.ml
 - Skipping generation of .mli
-- (cd _build/default/template && /home/opam/.opam/default/bin/ocaml-crunch -m plain ppx -o ppx.ml)
-- Generating ppx.ml
+- (cd _build/default/template && /home/opam/.opam/default/bin/ocaml-crunch -m plain cli -o cli.ml)
+- Generating cli.ml
 - Skipping generation of .mli
 - (cd _build/default/template && /home/opam/.opam/default/bin/ocaml-crunch -m plain bin -o bin.ml)
 - Generating bin.ml
 - Skipping generation of .mli
-- (cd _build/default/template && /home/opam/.opam/default/bin/ocaml-crunch -m plain cli -o cli.ml)
-- Generating cli.ml
+- (cd _build/default/template && /home/opam/.opam/default/bin/ocaml-crunch -m plain ppx -o ppx.ml)
+- Generating ppx.ml
 - Skipping generation of .mli
 - (cd _build/default/template && /home/opam/.opam/default/bin/ocaml-crunch -m plain bs-react -o bs_react.ml)
 - Generating bs_react.ml

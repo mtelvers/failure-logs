@@ -13,7 +13,6 @@ Processing: [default: loading data]
 -                                         ^^^^^^
 - Alert deprecated: Tyxml.Html.pcdata
 - Use txt instead
-[ERROR] The compilation of mastodon-archive-viewer.0.3 failed at "dune build -p mastodon-archive-viewer -j 767".
 - File "src/main.ml", line 286, characters 50-56:
 - 286 |     | Some summary -> [tr [td [b [pcdata "CW: "]; pcdata summary]]]
 -                                                         ^^^^^^
@@ -93,4 +92,5 @@ Processing: [default: loading data]
 - 355 |   Cmdliner.Term.pure main $
 -         ^^^^^^^^^^^^^^^^^^
 - Error: Unbound value Cmdliner.Term.pure
+[ERROR] The compilation of mastodon-archive-viewer.0.3 failed at "dune build -p mastodon-archive-viewer -j 767".
 build failed... 

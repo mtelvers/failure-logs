@@ -14,7 +14,6 @@ Processing: [default: loading data]
 - 272 |     | Some summary -> [tr [td [b [pcdata "CW: "]; pcdata summary]]]
 -                                                         ^^^^^^
 - Alert deprecated: Tyxml.Html.pcdata
-[ERROR] The compilation of mastodon-archive-viewer.0.2 failed at "dune build -p mastodon-archive-viewer -j 767".
 - Use txt instead
 - File "src/main.ml", line 273, characters 41-47:
 - 273 |     | None when sensitive -> [tr [td [b [pcdata "Sensitive media"]]]]
@@ -72,6 +71,7 @@ Processing: [default: loading data]
 - Alert deprecated: Tyxml.Html.pcdata
 - Use txt instead
 - File "src/main.ml", line 314, characters 8-14:
+[ERROR] The compilation of mastodon-archive-viewer.0.2 failed at "dune build -p mastodon-archive-viewer -j 767".
 - 314 |         pcdata (Format.sprintf "%a: " print_time t);
 -               ^^^^^^
 - Alert deprecated: Tyxml.Html.pcdata

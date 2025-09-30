@@ -19,7 +19,6 @@ Processing: [default: loading data]
 - instead.
 - Note: You can use "dune upgrade" to convert your project to dune.
 - File "src-c/native/jbuild", line 1, characters 0-0:
-[ERROR] The compilation of checkseum.0.0.2 failed at "jbuilder build -p checkseum -j 767".
 - Warning: jbuild files are deprecated, please convert this file to a dune file
 - instead.
 - Note: You can use "dune upgrade" to convert your project to dune.
@@ -47,4 +46,5 @@ Processing: [default: loading data]
 - 36 |   let exits = Term.default_exits in
 -                    ^^^^^^^^^^^^^^^^^^
 - Error: Unbound value Term.default_exits
+[ERROR] The compilation of checkseum.0.0.2 failed at "jbuilder build -p checkseum -j 767".
 build failed... 

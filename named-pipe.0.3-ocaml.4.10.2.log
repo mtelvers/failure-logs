@@ -128,6 +128,7 @@ Processing: [default: loading data]
 - ocamlfind: [WARNING] Package `threads': Linking problems may arise because of the missing -thread or -vmthread switch
 - + /home/opam/.opam/default/bin/ocamlfind ocamlc -a -dllib -lnamed-pipe_lwt_stubs -cclib -lnamed-pipe_lwt_stubs -I lwt lwt/named_pipe_lwt.cmo -o lwt/named-pipe_lwt.cma
 - + /home/opam/.opam/default/bin/ocamlfind ocamlopt -c -g -annot -bin-annot -I lib -ccopt -I -ccopt /home/opam/.opam/default/lib/lwt -package unix -package lwt.unix -I lwt -I lib -o lwt/named_pipe_lwt.cmx lwt/named_pipe_lwt.ml
+[ERROR] The compilation of named-pipe.0.3 failed at "make".
 - + /home/opam/.opam/default/bin/ocamlfind ocamlopt -c -g -annot -bin-annot -I lib -ccopt -I -ccopt /home/opam/.opam/default/lib/lwt -package unix -package lwt.unix -I lwt -I lib -o lwt/named_pipe_lwt.cmx lwt/named_pipe_lwt.ml
 - ocamlfind: [WARNING] Package `threads': Linking problems may arise because of the missing -thread or -vmthread switch
 - + /home/opam/.opam/default/bin/ocamlfind ocamlopt -a -cclib -lnamed-pipe_lwt_stubs -I lwt lwt/named_pipe_lwt.cmx -o lwt/named-pipe_lwt.cmxa
@@ -143,5 +144,4 @@ Processing: [default: loading data]
 - Command exited with code 2.
 - E: Failure("Command ''/home/opam/.opam/default/bin/ocamlbuild' lib/libnamed-pipe_stubs.a lib/dllnamed-pipe_stubs.so lib/named-pipe.cma lib/named-pipe.cmxa lib/named-pipe.a lib/named-pipe.cmxs lwt/libnamed-pipe_lwt_stubs.a lwt/dllnamed-pipe_lwt_stubs.so lwt/named-pipe_lwt.cma lwt/named-pipe_lwt.cmxa lwt/named-pipe_lwt.a lwt/named-pipe_lwt.cmxs src/pipecat.native -use-ocamlfind -tag debug' terminated with error code 10")
 - make: *** [Makefile:7: build] Error 1
-[ERROR] The compilation of named-pipe.0.3 failed at "make".
 build failed... 

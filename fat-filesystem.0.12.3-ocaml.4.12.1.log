@@ -17,7 +17,6 @@ Processing: [default: loading data]
 - use Fmt.kstr instead.
 - File "src/fat_fs.ml", line 192, characters 6-15:
 - 192 |       Fmt.kstrf Lwt.fail_with "error reading essential sectors: %a" pp_error e
-[ERROR] The compilation of fat-filesystem.0.12.3 failed at "jbuilder build -p fat-filesystem -j 767".
 -             ^^^^^^^^^
 - Alert deprecated: Fmt.kstrf
 - use Fmt.kstr instead.
@@ -55,4 +54,5 @@ Processing: [default: loading data]
 -                     ^^^^^^^^^
 - Alert deprecated: Fmt.kstrf
 - use Fmt.kstr instead.
+[ERROR] The compilation of fat-filesystem.0.12.3 failed at "jbuilder build -p fat-filesystem -j 767".
 build failed... 

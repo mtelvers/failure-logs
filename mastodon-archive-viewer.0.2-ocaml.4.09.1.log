@@ -45,6 +45,7 @@ Processing: [default: loading data]
 -                               ^^^^^^
 - Alert deprecated: Tyxml.Html.pcdata
 - Use txt instead
+[ERROR] The compilation of mastodon-archive-viewer.0.2 failed at "dune build -p mastodon-archive-viewer -j 767".
 - File "src/main.ml", line 284, characters 12-18:
 - 284 |     | DM -> pcdata "Direct Message"
 -                   ^^^^^^
@@ -76,7 +77,6 @@ Processing: [default: loading data]
 - Alert deprecated: Tyxml.Html.pcdata
 - Use txt instead
 - File "src/main.ml", line 315, characters 27-33:
-[ERROR] The compilation of mastodon-archive-viewer.0.2 failed at "dune build -p mastodon-archive-viewer -j 767".
 - 315 |         a ~a:[a_href url] [pcdata url]
 -                                  ^^^^^^
 - Alert deprecated: Tyxml.Html.pcdata
